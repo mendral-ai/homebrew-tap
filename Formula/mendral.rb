@@ -1,26 +1,26 @@
 class Mendral < Formula
   desc "CLI for Mendral — AI-powered software delivery insights"
   homepage "https://github.com/mendral-ai/mendral-cli"
-  version "v0.1.0"
+  version "v0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.1.0/mendral-darwin-arm64.tar.gz"
-      sha256 "8a79ad2fdad2b611a5150588a3ef8f0a115ee7158bf635dfce2dcb07b8debcde"
+      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.2.0/mendral-darwin-arm64.tar.gz"
+      sha256 "c5cc6e82c2998149ba0dad260cfe125d3a1c35491e04c309884357f4c018dba2"
     else
-      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.1.0/mendral-darwin-amd64.tar.gz"
-      sha256 "a1bad4d4424e9da1dd857672bc07cfa762ae153623a814278d73cb3736fa955b"
+      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.2.0/mendral-darwin-amd64.tar.gz"
+      sha256 "56140a198433cfc81389bb7b2e881dd6f02883b396d47eb34462bc3f1adafe15"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.1.0/mendral-linux-arm64.tar.gz"
-      sha256 "140411beb873a63885aaf05d44bef5686eaa165949385736edac587a35048342"
+      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.2.0/mendral-linux-arm64.tar.gz"
+      sha256 "21c43697035b4c88d8b399f6da9192a349f59c5e6a7f485958052f9eba17b3fe"
     else
-      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.1.0/mendral-linux-amd64.tar.gz"
-      sha256 "c190092ef92b98aa256b6865c767385ee909b1daac5ef195f33959db972f07f6"
+      url "https://github.com/mendral-ai/mendral-cli/releases/download/v0.2.0/mendral-linux-amd64.tar.gz"
+      sha256 "c1efd0dfb142200e59f4ad576b01a8c9c843057b930b44832ec3a4b53ea9d194"
     end
   end
 
